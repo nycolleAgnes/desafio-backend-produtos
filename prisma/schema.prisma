@@ -1,0 +1,20 @@
+// Configuração da origem dos dados (banco PostgreSQL)
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Geração automática do cliente Prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Modelo Produto (estrutura da tabela no banco)
+model Produto {
+  id        Int      @id @default(autoincrement())
+  nome      String
+  preco     Float
+  categoria String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

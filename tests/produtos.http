@@ -1,0 +1,40 @@
+### Listar todos os produtos
+GET http://localhost:3000/api/produtos
+Accept: application/json
+
+###
+
+### Buscar produto por ID
+GET http://localhost:3000/api/produtos/9
+Accept: application/json
+
+###
+
+### Criar produto
+POST http://localhost:3000/api/produtos
+Content-Type: application/json
+
+{
+  "id": 1,
+  "nome": "Produto Teste",
+  "preco": 10.5,
+  "categoria": "Eletrônico"
+}
+
+###
+
+### Atualizar produto
+PUT http://localhost:3000/api/produtos/9
+Content-Type: application/json
+
+{
+  "nome": "Produto Teste Atualizado",
+  "preco": 15.0,
+  "categoria": "Eletrônico"
+}
+
+###
+
+### Deletar produto
+DELETE http://localhost:3000/api/produtos/9
+Accept: application/json

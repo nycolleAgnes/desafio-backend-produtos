@@ -1,0 +1,36 @@
+{
+  "name": "desafio-backend-produtos",
+  "version": "1.0.0",
+  "description": "API REST de produtos com Node, TypeScript e Prisma",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nycolleAgnes/desafio-backend-produtos.git"
+  },
+  "keywords": [],
+  "author": "Nycolle Franco",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nycolleAgnes/desafio-backend-produtos/issues"
+  },
+  "homepage": "https://github.com/nycolleAgnes/desafio-backend-produtos#readme",
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.9.0",
+    "prisma": "^6.17.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
