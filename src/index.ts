@@ -10,7 +10,7 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send(`
     <h1> API de Produtos</h1>
-    <p>Bem-vinda, Nycolle! Sua API está rodando perfeitamente </p>
+    <p>Bem-vindo(a)! Sua API está rodando perfeitamente </p>
     <p>Use <a href="/api/produtos">/api/produtos</a> para ver os produtos.</p>
   `);
 });
@@ -54,5 +54,5 @@ app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 app.use("/api/produtos", produtoRoutes);
 
 app.listen(3000, () => {
-  console.log("✅ Servidor rodando em http://localhost:3000");
+  console.log("Servidor rodando em http://localhost:3000");
 });
